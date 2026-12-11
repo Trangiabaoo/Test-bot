@@ -1,0 +1,13 @@
+{
+  "prefix": "!",
+  "botName": "Outcome Bot",
+  "adminBypass": true,
+  "warnLimit": 3,
+  "antiLink": true,
+  "antiSpam": { "enabled": true, "threshold": 5, "windowSec": 5 },
+  "antiFlood": { "enabled": true, "threshold": 8, "windowSec": 4 },
+  "welcome": {
+    "enabled": true,
+    "template": "Chào {name} tới box {box}. Gõ !rules để xem luật."
+  }
+}
