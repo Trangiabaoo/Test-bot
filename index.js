@@ -57,5 +57,15 @@ function start(api, label, partnerGetter, opts = {}) {
 
 let api1 = null, api2 = null, ready = 0;
 function checkStart() { if (ready === 2) { start(api1, 'acc1', () => api2); start(api2, 'acc2', () => api1, { silent: true }); console.log('BOT ONLINE'); } }
-try { login({ appState: JSON.parse(fs.readFileSync('appstate.json','utf8')) }, (e, a) => { if(!e){api1=a; ready++; checkStart();} else console.log('Lỗi acc1:', e); }); } catch(e){ console.log('Thiếu appstate.json'); }
-try { login({ appState: JSON.parse(fs.readFileSync('appstate2.json','utf8')) }, (e, a) => { if(!e){api2=a; ready++; checkStart();} else console.log('Lỗi acc2:', e); }); } catch(e){ console.log('Thiếu appstate2.json'); }
+
+try { 
+  login({ appState: JSON.parse(fs.readFileSync('appstate.json','utf8')), forceLogin: true }, (e, a) => { 
+    if(!e){api1=a; ready++; checkStart();} else console.log('Lỗi acc1:', e.error); 
+  }); 
+} catch(e){ console.log('Thiếu appstate.json'); }
+
+try { 
+  login({ appState: JSON.parse(fs.readFileSync('appstate2.json','utf8')), forceLogin: true }, (e, a) => { 
+    if(!e){api2=a; ready++; checkStart();} else console.log('Lỗi acc2:', e.error); 
+  }); 
+} catch(e){ console.log('Thiếu appstate2.json'); }
