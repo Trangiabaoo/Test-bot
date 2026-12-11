@@ -2,7 +2,7 @@
   {
     "name": "c_user",
     "value": "100048899777855",
-    "domain": ".facebook.com",
+    "domain": ".messenger.com",
     "path": "/",
     "secure": true,
     "httpOnly": false,
@@ -19,7 +19,7 @@
   {
     "name": "fbl_st",
     "value": "100629656%3BT%3A29949526",
-    "domain": ".facebook.com",
+    "domain": ".messenger.com",
     "path": "/",
     "secure": true,
     "httpOnly": false,
@@ -36,7 +36,7 @@
   {
     "name": "fr",
     "value": "1ruGDD1dmymdbQOiC.AWfawc4qYby5ktZlUMzVy165BRx9QiS_AtAwyS3nqixxVNfyFoE.BrCbNF..AAA.0.0.BrG5w7.AWeBJ7QCTC_1x2z8YC-6-IKlQgU",
-    "domain": ".facebook.com",
+    "domain": ".messenger.com",
     "path": "/",
     "secure": true,
     "httpOnly": true,
@@ -53,7 +53,7 @@
   {
     "name": "pas",
     "value": "100054203701786%3Ad7RFhdJuuR%2C100048899777855%3ABtUNLalGif",
-    "domain": ".facebook.com",
+    "domain": ".messenger.com",
     "path": "/",
     "secure": true,
     "httpOnly": true,
@@ -70,7 +70,7 @@
   {
     "name": "sb",
     "value": "Bj4sak737Jm4ICqTJR4kFaUl",
-    "domain": ".facebook.com",
+    "domain": ".messenger.com",
     "path": "/",
     "secure": true,
     "httpOnly": true,
@@ -87,7 +87,7 @@
   {
     "name": "vpd",
     "value": "v1%3B781x428x3",
-    "domain": ".facebook.com",
+    "domain": ".messenger.com",
     "path": "/",
     "secure": true,
     "httpOnly": false,
@@ -104,7 +104,7 @@
   {
     "name": "wl_cbv",
     "value": "v2%3Bclient_version%3A3389%3Btimestamp%3A1796971579",
-    "domain": ".facebook.com",
+    "domain": ".messenger.com",
     "path": "/",
     "secure": true,
     "httpOnly": false,
@@ -121,7 +121,7 @@
   {
     "name": "xs",
     "value": "23%3ACSGNllaH0_JhZQ%3A2%3A1796971578%3A-1%3A-1",
-    "domain": ".facebook.com",
+    "domain": ".messenger.com",
     "path": "/",
     "secure": true,
     "httpOnly": true,
@@ -138,7 +138,7 @@
   {
     "name": "datr",
     "value": "7BDUapB2pe1nB-OuRhCZQ6Hp",
-    "domain": ".facebook.com",
+    "domain": ".messenger.com",
     "path": "/",
     "secure": true,
     "httpOnly": true,
@@ -155,7 +155,7 @@
   {
     "name": "wd",
     "value": "428x926",
-    "domain": ".facebook.com",
+    "domain": ".messenger.com",
     "path": "/",
     "secure": true,
     "httpOnly": false,
@@ -172,7 +172,7 @@
   {
     "name": "m_pixel_ratio",
     "value": "3",
-    "domain": ".facebook.com",
+    "domain": ".messenger.com",
     "path": "/",
     "secure": true,
     "httpOnly": false,
@@ -189,7 +189,7 @@
   {
     "name": "locale",
     "value": "vi_VN",
-    "domain": ".facebook.com",
+    "domain": ".messenger.com",
     "path": "/",
     "secure": true,
     "httpOnly": false,
@@ -206,7 +206,7 @@
   {
     "name": "ps_l",
     "value": "1",
-    "domain": ".facebook.com",
+    "domain": ".messenger.com",
     "path": "/",
     "secure": true,
     "httpOnly": true,
@@ -223,7 +223,7 @@
   {
     "name": "ps_n",
     "value": "1",
-    "domain": ".facebook.com",
+    "domain": ".messenger.com",
     "path": "/",
     "secure": true,
     "httpOnly": true,
@@ -240,7 +240,7 @@
   {
     "name": "dbln",
     "value": "%7B%22100054203701786%22%3A%22Q5EGNR5H%22%2C%22100048899777855%22%3A%22GEZQ7YVO%22%7D",
-    "domain": ".facebook.com",
+    "domain": ".messenger.com",
     "path": "/login/device-based/",
     "secure": true,
     "httpOnly": true,
